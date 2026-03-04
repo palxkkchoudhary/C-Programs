@@ -1,0 +1,42 @@
+/*#include <stdio.h>
+ int add(int a, int b){
+ return a+b;
+ }
+ int twice (int a){
+ return a*2;
+ }
+ int main() {
+  int result = add(10,20);
+  printf("%d\n",result);
+  int ans = twice(result);
+  printf("%d", ans);
+  }
+  #include <stdio.h>
+  int add(int a,int b){
+  int val= a + b;
+  int ans = twice(val);
+  return ans;
+  }
+  int twice(int a){
+  return a *2;
+  }
+  
+  int main() {
+  
+  int result = add(10,20);
+  printf("%d",result);
+  }*/
+  #include <stdio.h>
+  void printnumbers(int n){
+  for (int i = 1; i <= n ; i++){;
+  printf("%d\n",i);
+  }
+  }
+  int main(){
+   printnumbers(5);
+  return 0;
+  }
+  
+  
+
+
